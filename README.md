@@ -97,4 +97,4 @@ python .claude/skills/risk-calculator/scripts/calculate.py input.json
 
 ## Video walkthrough
 
-[Add video link here after recording]
+[Watch the demo on YouTube](https://youtu.be/98Lw5w0jW_U)
